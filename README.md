@@ -1,6 +1,6 @@
 # Samvaad — real-time chat, built on the MERN stack
 
-Samvaad ("dialogue" in Hindi) is a full-stack real-time messaging app:
+Samvaad is a full-stack real-time messaging app:
 
 - **MongoDB + Express + React + Node** for data and the app shell
 - **Socket.io** for real-time messaging, typing indicators, presence and read receipts
